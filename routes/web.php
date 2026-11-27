@@ -37,6 +37,7 @@ Route::middleware([
 ])->group(function () {
     /** Dashboard */
     Route::get(         'dashboard',                    [InformationController::class,    'dashboard'])         ->name('dashboard');
+    Route::get(         'statistiques',                 fn () => view('stats-frame'))                          ->name('stats.frame');
     /** Informations */
     Route::get(         'informations',                 [InformationController::class,    'informations'])      ->name('informations');
     Route::post(        'informations/{information}',   [InformationController::class,    'updateInformation']) ->name('informations.update');

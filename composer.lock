@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5dc8a65b2b4ff81e6e61e32db78948e7",
+    "content-hash": "8589354943d76892854ef199ff88585c",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -7662,6 +7662,45 @@
             },
             "time": "2025-12-02T11:56:42+00:00",
             "published-time": "2025-12-11T21:29:16+00:00"
+        },
+        {
+            "name": "vin-vui/laravel-stats",
+            "version": "v0.1.4",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/vin-vui/laravel-stats",
+                "reference": "7dde615f2c3e83506b905828f8ed2ed0ccfb3192"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/vin-vui/laravel-stats/zipball/7dde615f2c3e83506b905828f8ed2ed0ccfb3192",
+                "reference": "7dde615f2c3e83506b905828f8ed2ed0ccfb3192",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/console": "^11.0|^12.0|^13.0",
+                "illuminate/database": "^11.0|^12.0|^13.0",
+                "illuminate/support": "^11.0|^12.0|^13.0",
+                "php": "^8.2"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "VinVui\\Stats\\StatsServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "VinVui\\Stats\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "description": "Statistiques de visites maison pour les sites Laravel : sans cookie, tableau de bord dans l'admin.",
+            "time": "2026-11-27T15:30:29+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
